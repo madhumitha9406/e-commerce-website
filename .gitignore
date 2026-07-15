@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*.sqlite3
+.vscode/
+.env
+.DS_Store
+media/
