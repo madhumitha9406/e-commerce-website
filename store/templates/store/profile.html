@@ -1,0 +1,11 @@
+{% extends 'store/base.html' %}
+
+{% block title %}Profile | ShopNow{% endblock %}
+
+{% block content %}
+<section>
+    <h2>User Profile</h2>
+    <p>Welcome back, {{ user.username|default:'Guest' }}.</p>
+    <p>Manage your account details, shipping info, and past orders.</p>
+</section>
+{% endblock %}

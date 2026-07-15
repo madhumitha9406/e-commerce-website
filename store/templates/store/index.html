@@ -1,0 +1,29 @@
+{% extends 'store/base.html' %}
+
+{% block title %}Home | ShopNow{% endblock %}
+
+{% block content %}
+<section class="hero">
+    <h1>Discover great products</h1>
+    <p>Browse hand-picked products, add them to your cart, and complete your order in minutes.</p>
+    <a href="{% url 'products' %}" class="btn">Shop products</a>
+</section>
+
+<section class="product-grid">
+    <article class="product-card">
+        <h3>Classic T-Shirt</h3>
+        <p>Comfortable everyday tee for all seasons.</p>
+        <span>$25.00</span>
+    </article>
+    <article class="product-card">
+        <h3>Wireless Headphones</h3>
+        <p>Clear sound and sleek comfort.</p>
+        <span>$79.00</span>
+    </article>
+    <article class="product-card">
+        <h3>Smart Bottle</h3>
+        <p>Track hydration with a stylish smart bottle.</p>
+        <span>$39.00</span>
+    </article>
+</section>
+{% endblock %}

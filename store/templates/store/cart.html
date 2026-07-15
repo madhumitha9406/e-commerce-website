@@ -1,0 +1,20 @@
+{% extends 'store/base.html' %}
+
+{% block title %}Cart | ShopNow{% endblock %}
+
+{% block content %}
+<section>
+    <h2>Your Cart</h2>
+    <div class="cart-list">
+        <div class="cart-item">
+            <span>Classic T-Shirt</span>
+            <span>1 x $25.00</span>
+        </div>
+        <div class="cart-item">
+            <span>Wireless Headphones</span>
+            <span>1 x $79.00</span>
+        </div>
+    </div>
+    <a href="{% url 'checkout' %}" class="btn">Proceed to checkout</a>
+</section>
+{% endblock %}

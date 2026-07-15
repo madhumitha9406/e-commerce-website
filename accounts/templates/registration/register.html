@@ -1,0 +1,14 @@
+{% extends 'store/base.html' %}
+
+{% block title %}Register | ShopNow{% endblock %}
+
+{% block content %}
+<section class="auth-card">
+    <h2>Create account</h2>
+    <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit" class="btn">Register</button>
+    </form>
+</section>
+{% endblock %}

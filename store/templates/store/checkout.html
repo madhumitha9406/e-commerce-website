@@ -1,0 +1,23 @@
+{% extends 'store/base.html' %}
+{% load static %}
+
+{% block title %}Checkout | ShopNow{% endblock %}
+
+{% block content %}
+<section class="checkout-form">
+    <h2>Checkout</h2>
+    <form>
+        <label>Full name</label>
+        <input type="text" name="full_name">
+        <label>Email</label>
+        <input type="email" name="email">
+        <label>Address</label>
+        <textarea name="address"></textarea>
+        <button type="button" class="btn place-order">Place order</button>
+    </form>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script src="{% static 'store/js/checkout.js' %}"></script>
+{% endblock %}
